@@ -5,3 +5,4 @@ pyotp
 qrcode
 python-dotenv
 psycopg2-binary
+psycopg[binary]
